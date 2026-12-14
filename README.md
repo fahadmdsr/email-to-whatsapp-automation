@@ -6,7 +6,7 @@ An automated document-delivery workflow built using **Make.com, Email, HTTP, and
 This project automatically monitors a Hostinger email inbox, identifies messages from a specified sender, retrieves PDF attachments, and forwards them to a designated WhatsApp group for free. It can also send complete email as it is from more then one sender.
 
 ## 📸 Actual Automation Workflow
-
+![Make.com Automation Workflow](./automation-workflow.png)
 The screenshot above shows the actual Make.com scenario used in this project.
 
 ### Workflow Components
